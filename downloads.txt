@@ -1,0 +1,32 @@
+# In backend directory with venv activated
+pip install PyPDF2==3.0.1 python-docx==1.1.0 google-generativeai==0.8.3
+
+# Install all missing dependencies
+npm install web-vitals axios react-markdown
+
+# Remove the old requirements.txt and create new one with updated versions
+pip install Flask==3.0.0 Flask-CORS==4.0.0 Flask-SQLAlchemy==3.1.1 python-dotenv==1.0.0
+
+# Install database
+pip install SQLAlchemy==2.0.23
+
+# Install ML/NLP packages with compatible versions
+pip install torch==2.5.1 transformers==4.46.0 scikit-learn==1.5.2 nltk==3.9.1 spacy==3.8.2 sentence-transformers==3.3.1
+
+# Install text processing
+pip install textblob==0.18.0 fuzzywuzzy==0.18.0 python-Levenshtein==0.26.1
+
+# Install optional API packages
+pip install openai==1.54.0 google-generativeai==0.8.3
+
+# Install utilities
+pip install numpy==2.1.3 pandas==2.2.3 joblib==1.4.2 requests==2.32.3 python-dateutil==2.9.0
+
+# Install security packages
+pip install werkzeug==3.0.4 bcrypt==4.2.0 PyJWT==2.9.0
+
+# Download spaCy model
+python -m spacy download en_core_web_sm
+
+# Download NLTK data
+python -c "import nltk; nltk.download('punkt'); nltk.download('stopwords'); nltk.download('vader_lexicon'); nltk.download('punkt_tab')"
